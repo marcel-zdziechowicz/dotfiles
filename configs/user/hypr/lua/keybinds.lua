@@ -15,6 +15,7 @@ hl.bind(mainMod .. " + P", hl.dsp.window.pseudo())
 
 hl.bind(mainMod .. " + RETURN", hl.dsp.exec_cmd(vars.terminal))
 hl.bind(mainMod .. " + B", hl.dsp.exec_cmd(vars.browser))
+hl.bind(mainMod .. " + SHIFT + B", hl.dsp.exec_cmd(vars.work_browser))
 hl.bind(mainMod .. " + R", hl.dsp.exec_cmd(vars.menu))
 hl.bind(mainMod .. " + E", hl.dsp.exec_cmd(vars.fileManager))
 hl.bind(mainMod .. " + I", hl.dsp.layout("togglesplit"))    -- dwindle only

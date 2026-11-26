@@ -111,10 +111,11 @@ INSTALL=(
 	bat btop clang cloc eza fzf gdb
 	git neovim nodejs npm ripgrep
 	strace tmux yazi zoxide fd
-	jq lazygit glow smug atac
+	jq lazygit glow smug
 	gitleaks osv-scanner xdg-ninja
 	docker docker-compose
 	python-pipx python-hatchling
+	dbeaver # atac
 
 	qalculate-gtk brightnessctl mesa-utils
 
@@ -159,7 +160,8 @@ INSTALL=(
 
 	ghostty
 	mpv
-	brave-bin
+	# brave-bin
+	zen-browser
 	spotify
 	blueman
 	network-manager-applet
@@ -169,10 +171,10 @@ INSTALL=(
 	gimp
 	inkscape
 	spicetify-bin
-	notesnook
-	task
-	dooit
-	dooit-extras
+	#notesnook
+	# task
+	# dooit
+	# dooit-extras
 	matugen
 	smassh-bin
 	bind
@@ -190,7 +192,7 @@ INSTALL=(
 	radeontop
 	cava
 	upower
-	discord
+	# discord
 	steam
 	cdrtools
 	cfitsio

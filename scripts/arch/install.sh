@@ -3,11 +3,11 @@ set -euo pipefail
 
 source ~/dotfiles/scripts/variables.sh
 
-git clone https://aur.archlinux.org/yay-bin.git
-cd yay-bin
-makepkg -sic --noconfirm
-cd ..
-rm -rf yay-bin
+#git clone https://aur.archlinux.org/yay-bin.git
+#cd yay-bin
+#makepkg -sic --noconfirm
+#cd ..
+#rm -rf yay-bin
 
 ARGS=(--noconfirm --answerdiff None 
 	--answerclean None --useask

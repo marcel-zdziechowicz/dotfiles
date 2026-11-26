@@ -50,6 +50,7 @@ export SSH_AUTH_SOCK="$XDG_RUNTIME_DIR/ssh-agent.sock"
 
 eval "$(zoxide init zsh)"
 
+alias vim=nvim
 alias ls=eza
 alias cat=bat
 alias cd=z

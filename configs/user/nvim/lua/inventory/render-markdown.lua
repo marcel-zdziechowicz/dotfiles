@@ -1,3 +1,4 @@
+-- This plugin was crashing my neovim
 return {
 	{
 		'MeanderingProgrammer/render-markdown.nvim',
